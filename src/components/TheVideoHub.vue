@@ -1,0 +1,19 @@
+<template>
+  <div>
+    <iframe
+      width="560"
+      height="315"
+      src="https://youtu.be/tDWTwtDdGLw?si=ZbnYbdCXcRMlU8Ks"
+      frameborder="10"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture allowfullscrean;
+      "
+    >
+    </iframe>
+  </div>
+</template>
